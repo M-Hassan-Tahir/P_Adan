@@ -1,2 +1,9 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+Content/Frank_Pack/** filter=lfs diff=lfs merge=lfs -text
+Content/DualSwordAnimationV1/** filter=lfs diff=lfs merge=lfs -text
+Content/ImpactFrames/** filter=lfs diff=lfs merge=lfs -text
+Content/SwordAnimsetPro/** filter=lfs diff=lfs merge=lfs -text
+Content/Lucy/** filter=lfs diff=lfs merge=lfs -text
+Content/ARPG_Warrior/** filter=lfs diff=lfs merge=lfs -text
